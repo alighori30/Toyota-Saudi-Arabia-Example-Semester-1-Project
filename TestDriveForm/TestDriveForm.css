@@ -1,0 +1,275 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.page-wrapper {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 10px 0 15px;
+    color: #000;
+}
+
+/* Navigation Bar */
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+.header-1 {
+    background-color: #fff;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0.5px 0.5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.big-red-line {
+    width: 500px;
+    height: 10px;
+    background-color: #e61111fa;
+    border: none;
+    margin-left: 0;
+}
+
+.header-links {
+    display: flex;
+    font-size: small;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    color: #a7a2a2;
+    gap: 30px;
+}
+
+.aljlogo img{
+    height: 30px;
+    width: 100px;
+}
+
+.logo {
+    font-size: 1.4em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 25px;
+    margin-right: 10px;
+}
+
+.logo .hashtag {
+    color: #e61111fa;
+    font-size: 0.75em;
+    font-weight: 1000;
+    margin-left: 5px;
+}
+
+nav a {
+    margin-left: 20px;
+    font-size: 0.95em;
+}
+
+.main-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.intro-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+
+
+.vehicle-section {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+    align-items: flex-start; 
+    margin-top: -10px;
+}
+
+.vehicle-left {
+    flex: 0 0 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+
+.preview-box {
+    flex: 0 0 400px;
+    margin-top: -20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+    background: none;
+    min-height: 250px;
+    visibility: hidden; 
+}
+
+.preview-box.show {
+    visibility: visible; 
+}
+
+.preview-box img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* GRID ROWS */
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+/* INPUTS / SELECTS */
+input, select {
+    padding: 12px 15px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+    outline: none;
+    font-family: inherit;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #eb0a1e;
+}
+
+
+
+select:valid {
+    color: #333;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+
+
+/* SUBMIT BUTTON */
+
+.btn-container {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 25px;  
+}
+
+
+.submit-btn {
+    width: 180px;
+    padding: 12px 20px;
+    margin-top: 25px;
+
+    font-size: 16px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .vehicle-section {
+        flex-direction: column;
+    }
+    
+    .vehicle-left {
+        flex: 1;
+        width: 100%;
+    }
+    
+    .preview-box {
+        width: 100%;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+/* Recaptcha center alignment */
+.recaptcha-container {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.terms-error {
+    color: #d60000;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: 26px;
+    line-height: 1.4;
+}
+
+
+input.error, select.error {
+    border-color: #d60000;
+    background-color: #fff5f5;
+}
+
+.error-message {
+    color: #d60000;
+    font-size: 12px;
+    margin-top: 5px;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}

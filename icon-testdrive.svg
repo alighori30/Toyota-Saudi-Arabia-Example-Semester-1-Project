@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="47" viewBox="0 0 48 47">
+    <defs>
+        <path id="prefix__a" d="M0 47L48 47 48 0 0 0z"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <path stroke="#000" stroke-width="2" d="M14 41H6v3c0 1.104.896 2 2 2h4c1.104 0 2-.896 2-2v-3zM8 26l-.621-2.485C7.156 22.625 6.356 22 5.438 22H3c-1.104 0-2 .896-2 2v.36c0 .953.673 1.775 1.607 1.961L6 27M34 41h8v3c0 1.104-.896 2-2 2h-4c-1.104 0-2-.896-2-2v-3zM32 34c0-1.104-.896-2-2-2H18c-1.104 0-2 .896-2 2v1c0 1.104.896 2 2 2h12c1.104 0 2-.896 2-2v-1zM7 37L10 37M7 31L13 31"/>
+        <mask id="prefix__b" fill="#fff">
+            <use xlink:href="#prefix__a"/>
+        </mask>
+        <path stroke="#000" stroke-width="2" d="M38 26H10c-3.313 0-6 2.687-6 6v7c0 1.104.896 2 2 2h36M37 23.75l-1.944-4.375C34.414 17.931 32.981 17 31.4 17H16.6c-1.581 0-3.014.931-3.656 2.375L10 26h27M43.91 31c-.478-2.837-2.938-5-5.91-5" mask="url(#prefix__b)"/>
+        <path stroke="#EB0A1E" stroke-width="2" d="M37 11L47 11 47 1 37 1z" mask="url(#prefix__b)"/>
+        <path stroke="#EB0A1E" stroke-width="2" d="M40 5L42 7 47 1M37 26L47 26 47 16 37 16z" mask="url(#prefix__b)"/>
+        <path stroke="#EB0A1E" stroke-width="2" d="M40 20L42 22 47 16M37 41L47 41 47 31 37 31z" mask="url(#prefix__b)"/>
+    </g>
+</svg>

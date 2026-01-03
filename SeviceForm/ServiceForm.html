@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book A Service</title>
+
+    <link rel="stylesheet" href="ServiceForm.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        (function () {
+            emailjs.init({ publicKey: "kmJK5iQvn5XXmlVxz" });
+        })();
+    </script>
+ 
+   
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+
+    <script src="data.js"></script>
+    <script src="ServiceForm.js"></script>
+</head>
+
+
+<body>
+    <header class="header-1">
+        <div class="logo"><img src="logo_new.svg" alt="Toyota Logo"></img><hr class="big-red-line"></hr><span class="hashtag">#YourTomorrowToday</span></div>
+        <nav class="header-links">
+            <a href="../SeviceForm/ServiceForm.html">Book a Service</a>|<a href="https://parts.toyota.com.sa/en/?utm_source=Toyota_website&utm_medium=Referral&utm_campaign=main_toyota_button&utm_id=001">Spare Parts</a>|<a href="../TestDriveForm/TestDriveForm.html">Book a Test Drive</a><div class="aljlogo"><img src="alj_motors_log_eng_pos_reg-header.png"></img></div>
+        </nav>
+    </header>
+    <div class="page-wrapper">
+        <h1 class="main-title">Book A Service</h1>
+
+        <p class="intro-text">
+            Booking an appointment at our award winning service centers could not be easier. Simply fill out the form
+            and we'll be in touch within 48 hours to arrange a time and day for you to have your car looked at.
+        </p>
+
+        <p class="intro-text">
+            The form should take less than 5 minutes to complete. But you can try our new service app which provides more
+            vivid experience and information about your service.
+        </p>
+
+        <div class="store-buttons">
+            <a href="https://play.google.com/store/apps/details?id=com.mirum.Toyota.alj&hl" target="_blank"><img src="Google_Play_Store_badge.svg" class="store-img" /></a>
+            <a href="https://apps.apple.com/us/app/toyota-1-saudi-arabia/id1466068420" target="_blank"><img src="Download_on_the_App_Store_Badge.svg" class="store-img" /></a>
+        </div>
+
+        <div class="container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="section-title">Contact Information</div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>First Name*</label>
+                    <input type="text" required id="first_name" />
+                </div>
+
+                <div class="form-group">
+                    <label>Last Name*</label>
+                    <input type="text" required id="last_name" />
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Email*</label>
+                    <input type="email" required id="email" />
+                </div>
+
+                <div class="form-group">
+                    <label>Phone No*</label>
+                    <input type="tel" placeholder="05XXXXXXXX" required id="phone_no" />
+                </div>
+            </div>
+
+            <!-- VEHICLE INFORMATION -->
+            <div class="section-title">Vehicle Information</div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Model Year*</label>
+                    <select id="ModelYear"></select>
+                </div>
+
+                <div class="form-group">
+                    <label>Car Model*</label>
+                    <select id="car_model"></select>
+                </div>
+            </div>
+
+            <!-- CITY & CENTER -->
+            <div class="section-title">Choose a city and center for your service</div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>City*</label>
+                    <select id="city"></select>
+                </div>
+
+                <div class="form-group">
+                    <label>Centre*</label>
+                    <select id="centre"></select>
+                </div>
+            </div>
+
+            <!-- APPOINTMENT TYPE -->
+            <div class="section-title">Appointment Information*</div>
+
+            <div class="appointment-row">
+                <div class="appointment-box" id="service_box">Other Services</div>
+                <div class="appointment-box" id="maintenance_box">Periodic Maintenance</div>
+            </div>
+
+            <input type="hidden" id="appointment_type" value="service">
+
+            <!-- DATE -->
+            <div class="section-title">What is your preferred date for your service?</div>
+
+            <div class="form-group" style="max-width: 300px;">
+                <input type="date" id="service_date" class="date-input" />
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="section-title">Please add any extra information about your appointment request</div>
+
+            <div class="form-group">
+                <textarea id="extra_message" maxlength="300" placeholder="Enter message (maximum 300 characters)"></textarea>
+            </div>
+
+   <!-- Terms & Conditions Checkbox -->
+    <div class="terms-container">
+        <input type="checkbox" id="agree_terms" required />
+        <label for="agree_terms">
+            I have read and unconditionally agree to the 
+            terms and conditions
+        </label>
+    </div>
+
+    <div class="terms-error" id="terms_error" style="display: none;">
+        I have read and unconditionally agree to the terms and conditions is required.
+    </div>
+
+    <!-- Privacy Policy Expandable Box -->
+    <div class="policy-box">
+        <span>By giving us consent, you agree that you have full legal capacity and have read the <a href="https://www.toyota.com/support/privacy-notice/" target="_blank"> privacy policy </a> 
+        </span>
+        <span class="dropdown-arrow">▼</span>
+    </div>
+
+    <!-- Marketing Consent Section -->
+    <p class="marketing-consent-title">
+        I consent to receive direct marketing communications from Toyota as indicated by me through the below-mentioned checkboxes:
+    </p>
+
+<div class="marketing-options">
+    <label><input type="checkbox" id="select_all" /> Select All</label>
+    <label><input type="checkbox" class="marketing-checkbox" id="sms" /> SMS</label>
+    <label><input type="checkbox" class="marketing-checkbox" id="email" /> Email</label>
+    <label><input type="checkbox" class="marketing-checkbox" id="phone" /> Phone Call</label>
+    <label><input type="checkbox" class="marketing-checkbox" id="whatsapp" /> Whatsapp</label>
+    <label><input type="checkbox" class="marketing-checkbox" id="social" /> Social Media</label>
+</div>
+
+
+<!-- Recaptcha -->
+<div class="recaptcha-container">
+    <div class="g-recaptcha" data-sitekey="6LdJQw4sAAAAAM6wJs0JTmq7ry6QhghD6IMCzqvB"></div>
+</div>
+
+
+            <!-- SUBMIT -->
+            <button class="submit-btn" onclick="sendEmail('car')">Submit</button>
+
+
+        </div>
+    </div>
+</body>
+</html>
